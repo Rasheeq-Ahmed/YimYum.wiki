@@ -1,0 +1,46 @@
+# YimYum
+
+
+## Users
+
+| Column        | Data Type     |details|
+| ------------- |:-------------:| -----:|
+| 'id'            | integer       | not null,primary key|
+| 'username'     | string      |   not null, indexed unique |
+| 'email'    | string      |   not null, indexed unique |
+| 'password_digest' | string      |   not null|
+| 'session_token'     | string      |   not null, indexed unique |
+| 'created_at' | datetime      |   not null|
+| 'updated_at' | datetime      |   not null|
+
+* index on 'username, unique: true'
+* index on 'email, unique: true'
+* index on 'session_token, unique: true'
+
+## Videos
+
+| Column        | Data Type     |details|
+| ------------- |:-------------:| -----:|
+| 'id'            | integer       | not null, primary key|
+| 'caption'     | string      |   not null |
+| 'creator_id'     | integer      |   not null, indexed, foreign key |
+| 'created_at' | datetime      |   not null|
+| 'updated_at' | datetime      |   not null|
+
+* 'creator_id' references 'users'
+* index on 'creator_id'
+
+
+## likes
+
+| Column        | Data Type     |details|
+| ------------- |:-------------:| -----:|
+| 'id'            | integer       | not null, primary key|
+| 'user_id'     | integer      |   not null, indexed, foreign key |
+| 'video_id'     | integer      |   not null, indexed, foreign key |
+| 'created_at' | datetime      |   not null|
+| 'updated_at' | datetime      |   not null|
+
+* 'user_id' references 'users'
+* 'video_id' references 'videos'
+* index on '[:user_id, :video_id], unique: true'
