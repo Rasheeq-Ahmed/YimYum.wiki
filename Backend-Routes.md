@@ -17,7 +17,7 @@
 * `GET /api/videos` - returns video feed
 * `GET /api/:user_id/videos` - returns a user's videos
 * `POST /api/videos/:video_id` - create a video
-* `DELETE /api/videos/:video_id - delete a video
+* `DELETE /api/videos/:video_id` - delete a video
 
 ### `comments`
 * `GET /api/videos/:video_id/comments` - returns all comments on a video
