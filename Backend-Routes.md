@@ -22,7 +22,7 @@
 ### `comments`
 * `GET /api/videos/:video_id/comments` - returns all comments on a video
 * `POST /api/videos/:video_id/comments` - create a new comment on a video
-* `DELETE /api/videos/:video_id/comments`/:comment_id - delete a comment on a video
+* `DELETE /api/videos/:video_id/comments/:comment_id` - delete a comment on a video
 
 ### `likes`
 * `POST /api/videos/:video_id/likes` - likes a video
