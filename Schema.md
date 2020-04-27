@@ -41,6 +41,9 @@
 | `created_at` | datetime      |   not null|
 | `updated_at` | datetime      |   not null|
 
+* `author_id` references `users`
+* `video_id` references `videos`
+
 ## likes
 
 | Column        | Data Type     |details|
