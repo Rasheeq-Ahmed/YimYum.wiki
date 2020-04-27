@@ -1,7 +1,7 @@
 # YimYum
 
 
-## Users
+## users
 
 | Column        | Data Type     |details|
 | ------------- |:-------------:| -----:|
@@ -17,7 +17,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## Videos
+## videos
 
 | Column        | Data Type     |details|
 | ------------- |:-------------:| -----:|
@@ -30,6 +30,16 @@
 * `creator_id` references `users`
 * index on `creator_id`
 
+## comments
+
+| Column        | Data Type     |details|
+| ------------- |:-------------:| -----:|
+| `id`            | integer       | not null, primary key|
+| `body`     | string      |   not null |
+| `author_id`     | integer      |   not null, indexed, foreign key |
+| `video_id`     | integer      |   not null, indexed, foreign key |
+| `created_at` | datetime      |   not null|
+| `updated_at` | datetime      |   not null|
 
 ## likes
 
