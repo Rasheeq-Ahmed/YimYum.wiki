@@ -51,9 +51,9 @@
 | Column        | Data Type     |details|
 | ------------- |:-------------:| -----:|
 | `id`            | integer       | not null, primary key|
-| `likeable_id`     | integer      |   not null|
+| `likeable_id`     | integer      |   not null, foreign key|
 | `likeable_type`     | string      |   not null |
-| `liker_id`     | integer      |   not null |
+| `liker_id`     | integer      |   not null, foreign key |
 
 | `created_at` | datetime      |   not null|
 | `updated_at` | datetime      |   not null|
