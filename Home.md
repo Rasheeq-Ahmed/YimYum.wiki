@@ -2,7 +2,7 @@ Welcome to the YimYum wiki!
 
 YimYum is a clone of TikTok, a popular social media video sharing platform.
 
-### [Live Link](https://tiktok.com)
+### [Live Link](https://yimyum.herokuapp.com/#/)
 
 * [MVP List](https://github.com/Rasheeq-Ahmed/YimYum/wiki/Sample-State)
 * [Sample State](https://github.com/Rasheeq-Ahmed/YimYum/wiki/Sample-State)
